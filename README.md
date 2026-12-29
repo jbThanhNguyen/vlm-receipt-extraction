@@ -19,21 +19,21 @@ data checks → train / val / test split → a tested scoring script → zero-sh
 }
 ```
 
-### Results (val, 173 receipts)
+### Results (test, 173 receipts, run once)
 
-Accuracy in %, valid JSON 100 % for both. Time per receipt on a Kaggle T4.
+Accuracy in %. Time per receipt on a Kaggle T4. LoRA: r = 16, 2 epochs on 807 receipts.
 
-| Setting | SELLER | ADDRESS | TIMESTAMP | TOTAL_COST | All 4 | s / receipt |
-|---|---|---|---|---|---|---|
-| Zero-shot | 64.2 | 63.0 | **86.1** | 80.9 | 45.7 | 6.3 |
-| LoRA (r=16, 2 epochs, 807 receipts) | **86.7** | **87.9** | 85.5 | **82.1** | **69.9** | 9.6 |
+| Setting | SELLER | ADDRESS | TIMESTAMP | TOTAL_COST | All 4 | Valid JSON | s / receipt |
+|---|---|---|---|---|---|---|---|
+| Zero-shot | 57.8 | 68.2 | 86.7 | 83.8 | 40.5 | 100 | 6.2 |
+| LoRA | **89.6** | **90.2** | **87.9** | **85.0** | **71.1** | 99.4 | 10.1 |
 
-Test-set results (run once, `notebooks/07_test_kaggle.ipynb`): *pending*.
+On val (used for analysis): zero-shot 64.2 / 63.0 / 86.1 / 80.9, all 4 = 45.7; LoRA 86.7 / 87.9 / 85.5 / 82.1, all 4 = 69.9.
 
 ### Key findings
 
-- **LoRA adds +24 points on "all 4 fields correct"** (45.7 → 69.9), almost entirely by learning the dataset's
-  annotation conventions for SELLER and ADDRESS: 85 answers fixed, 3 broken.
+- **LoRA adds +31 points on "all 4 fields correct" on test** (40.5 → 71.1; +24 on val), almost entirely by learning
+  the dataset's annotation conventions for SELLER and ADDRESS: on test 96 answers fixed, 3 broken.
 - **Dates and totals barely change.** The base model already reads them well; most remaining misses are label problems
   (51 misses are fields the label leaves empty while the model gives an answer; in a manual check, 2 of 4 wrong totals were wrong labels).
 - **Cost:** fine-tuning took ~1.5 h on a free Kaggle T4 and trains 0.7 % of the weights (33 M); the unmerged adapter makes inference ~50 % slower.
@@ -146,6 +146,8 @@ On Kaggle: GPU T4, Internet on, attach the datasets, **Run All**. Download `/kag
 - The same stores appear in train, val and test, so scores are likely optimistic for unseen stores.
 - Fuzzy matching can accept a different branch of the same chain when two long addresses share most of their text.
 - The official public-test images have no labels, so all evaluation uses the labelled split.
+- Greedy decoding can loop: on 1 test receipt the LoRA model repeated a digit until the 256-token limit, giving invalid JSON.
+  A repetition penalty would likely fix it but was not tuned, to keep the test run untouched.
 
 </details>
 
