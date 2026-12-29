@@ -1,0 +1,1039 @@
+img_id,raw,json_ok,sec,ok_SELLER,ok_ADDRESS,ok_TIMESTAMP,ok_TOTAL_COST
+mcocr_public_145013clltn.jpg,"{
+  ""SELLER"": ""SIEU THI BACH HOA TONG HOP"",
+  ""ADDRESS"": ""Số 5 Cẩm Táy - Cẩm Phả - QN"",
+  ""TIMESTAMP"": null,
+  ""TOTAL_COST"": ""72,000""
+}",True,5.25,True,True,True,True
+mcocr_public_145013tmibr.jpg,"{
+  ""SELLER"": ""Co.opMart HAU GIANG"",
+  ""ADDRESS"": ""188 Hau Giang, P.6, Q.6, TpHCM"",
+  ""TIMESTAMP"": ""21/05/2020 20:37:33"",
+  ""TOTAL_COST"": ""280,300.00""
+}",True,7.75,False,False,True,False
+mcocr_public_145013sbulh.jpg,"{
+  ""SELLER"": ""MINIMART ANAN"",
+  ""ADDRESS"": ""Chợ Súi Phu Thị Gia Lầm"",
+  ""TIMESTAMP"": ""13/08/2020-01:18"",
+  ""TOTAL_COST"": ""30,500""
+}",True,5.22,True,True,True,True
+mcocr_public_145013imsqw.jpg,"{
+  ""SELLER"": ""MINIMART ANAN"",
+  ""ADDRESS"": ""Chợ Súi Phu Thị Gia Lâm"",
+  ""TIMESTAMP"": ""13/08/2020-02:53"",
+  ""TOTAL_COST"": ""243,000""
+}",True,5.38,True,True,True,True
+mcocr_public_145013euvfm.jpg,"{
+  ""SELLER"": ""MINIMART ANAN"",
+  ""ADDRESS"": ""Chợ Súi Phu Thị Gia Laml"",
+  ""TIMESTAMP"": ""11/08/2020-16:38"",
+  ""TOTAL_COST"": ""102,000""
+}",True,5.28,True,True,True,True
+mcocr_public_145013aisfu.jpg,"{
+  ""SELLER"": ""SCTC CÔ THÔ 104 TRẦN PHÚ - CẦM PHA"",
+  ""ADDRESS"": ""104 Trần Phú - phường Cẩm Tây - Thành phố Cẩm Pha - Quảng Ninh"",
+  ""TIMESTAMP"": ""10/08/2020 07:58 CH"",
+  ""TOTAL_COST"": ""135.000đ""
+}",True,7.19,True,True,False,True
+mcocr_public_145013ebiff.jpg,"{
+  ""SELLER"": ""VIM+ QNH 1060-1062 Trần Phú"",
+  ""ADDRESS"": ""Số 1060-1062 Đường Trần Phú TP. Cẩm Phả, Quảng Ninh"",
+  ""TIMESTAMP"": ""13/08/2020 20:25"",
+  ""TOTAL_COST"": ""31.700""
+}",True,6.6,False,False,False,False
+mcocr_public_145013aqosh.jpg,"{
+  ""SELLER"": ""VM+ CNH 88 Trần Phú"",
+  ""ADDRESS"": ""Số 96 Đường Trần Phú, P. Cẩm Táy TP Cẩm Phả, T. Quảng Ninh."",
+  ""TIMESTAMP"": ""10/08/2020 10:50"",
+  ""TOTAL_COST"": ""7.800""
+}",True,6.39,False,True,True,True
+mcocr_public_145013aeriv.jpg,"{
+  ""SELLER"": ""MINIMART ANAN"",
+  ""ADDRESS"": ""Chợ Súi Phu Thị Gia Lầm"",
+  ""TIMESTAMP"": null,
+  ""TOTAL_COST"": ""99,000""
+}",True,4.38,True,True,True,True
+mcocr_public_145013vnlnm.jpg,"{
+  ""SELLER"": ""Phúc Anh Minimart"",
+  ""ADDRESS"": ""248 Cổ Bi - Gia Lâm - Hà Nội"",
+  ""TIMESTAMP"": ""26-06-2020"",
+  ""TOTAL_COST"": ""44,000""
+}",True,5.56,True,True,True,True
+mcocr_public_145013qrpce.jpg,"{
+  ""SELLER"": ""VIMMART"",
+  ""ADDRESS"": ""TỪ 7 NHÀ HƯƠNG TIỀN HẠT CẢ"",
+  ""TIMESTAMP"": ""13/08/2020"",
+  ""TOTAL_COST"": ""549.885 Đ""
+}",True,5.03,False,False,True,True
+mcocr_public_145013nwksx.jpg,"{
+  ""SELLER"": ""Bánh Marina Bay"",
+  ""ADDRESS"": ""vì gã BBQ 36g T26 T2"",
+  ""TIMESTAMP"": ""09/08/2020-17"",
+  ""TOTAL_COST"": ""10.000""
+}",True,5.19,False,False,True,False
+mcocr_public_145013yhzdy.jpg,"{
+  ""SELLER"": ""MINIMART ANAN"",
+  ""ADDRESS"": ""Chợ Súi Phủ Thị Gia Lầm"",
+  ""TIMESTAMP"": ""Ngày: 12/08/2020-16:15"",
+  ""TOTAL_COST"": ""95,000""
+}",True,5.75,True,True,True,True
+mcocr_public_145013iblsz.jpg,"{
+  ""SELLER"": ""MINIMART ANAN"",
+  ""ADDRESS"": ""Chợ Sùi Phú Thị Gia Lâm"",
+  ""TIMESTAMP"": ""17/08/2020-14:33"",
+  ""TOTAL_COST"": ""101,000""
+}",True,5.32,True,True,True,True
+mcocr_public_145013utfgs.jpg,"{
+  ""SELLER"": ""PHỐ MÔ"",
+  ""ADDRESS"": ""Tổ 7 khu Tân Lập 4 - P.Cẩm Thủy - Tp Cẩm Phả - Quảng Ninh"",
+  ""TIMESTAMP"": ""13/08/2020 - 20 14"",
+  ""TOTAL_COST"": ""70,000""
+}",True,5.99,True,True,True,True
+mcocr_public_145013wjnhn.jpg,"{
+  ""SELLER"": ""SIEU THI BACH HOA TONG HOP"",
+  ""ADDRESS"": ""So 5 Cẩm Táy - Cẩm Phả - QN"",
+  ""TIMESTAMP"": ""10/08/2020-11:"",
+  ""TOTAL_COST"": ""38,000""
+}",True,5.63,True,True,True,True
+mcocr_public_145013jtjmc.jpg,"{
+  ""SELLER"": ""PHỐ MÔ"",
+  ""ADDRESS"": ""Tổ 7 khu Tân Lập 4 - P.Cẩm Thủy - Tp.Cẩm Phả - Quảng Ninh"",
+  ""TIMESTAMP"": ""13/08/2020 - 21:21"",
+  ""TOTAL_COST"": ""50,000""
+}",True,5.66,True,True,True,True
+mcocr_public_145013rmrji.jpg,"{
+  ""SELLER"": ""MINIMART ANAN"",
+  ""ADDRESS"": ""Chợ Sui Phu Thị Gia Larm"",
+  ""TIMESTAMP"": ""Ngày: 12/08/2020-07:04"",
+  ""TOTAL_COST"": ""108,000""
+}",True,5.59,True,False,True,True
+mcocr_public_145013zlljn.jpg,"{
+  ""SELLER"": ""THE COFFEE HOUSE"",
+  ""ADDRESS"": ""403 Phan Huy ích, P.14, Q.Gò Vấp"",
+  ""TIMESTAMP"": ""01.10.2020 09:04"",
+  ""TOTAL_COST"": ""59 000""
+}",True,5.4,True,True,True,True
+mcocr_public_145013nwbcg.jpg,"{
+  ""SELLER"": ""NHÀ SÁCH GD-TC CẨM PHẢ"",
+  ""ADDRESS"": ""ĐC: 212 Đường Trần Phú- Cẩm Phả"",
+  ""TIMESTAMP"": ""Thời gian 10:26:50"",
+  ""TOTAL_COST"": ""716.000đ""
+}",True,5.93,True,True,True,True
+mcocr_public_145013dxngu.jpg,"{
+  ""SELLER"": ""VM+ HNI CC Nâng Hương"",
+  ""ADDRESS"": ""Số 583 Km9 đường Nguyễn Trãi P Văn Quán , Q. Hà Đông, TP HN"",
+  ""TIMESTAMP"": ""13/08/2020 21:26"",
+  ""TOTAL_COST"": ""23.600""
+}",True,8.02,False,True,True,False
+mcocr_public_145013adyee.jpg,"{
+  ""SELLER"": ""MINIMART ANAN"",
+  ""ADDRESS"": ""Chợ Súi Phu Thị Gia Lâm"",
+  ""TIMESTAMP"": ""Ngày: 09/08/2020-17:23"",
+  ""TOTAL_COST"": ""107,000""
+}",True,5.62,True,True,True,True
+mcocr_public_145013xtskr.jpg,"{
+  ""SELLER"": ""VM+ QNH 590 Trần Phú"",
+  ""ADDRESS"": ""Số 590 Trần Phú, P. Cẩm Thủy TP. Cẩm Phả, Quảng Ninh"",
+  ""TIMESTAMP"": ""15/08/2020 11:16"",
+  ""TOTAL_COST"": ""15.111""
+}",True,6.58,False,True,True,True
+mcocr_public_145013sxjox.jpg,"{
+  ""SELLER"": ""VM+ QNH Dự án quy đất đường sắt DA QĐ dọc tuyến DS Tô 3 Khu 2 P. Cẩm Sơn, TP. Cẩm Phả. T. QN"",
+  ""ADDRESS"": ""P. Cẩm Sơn, TP. Cẩm Phả. T. QN"",
+  ""TIMESTAMP"": ""15/08/2020 11:11"",
+  ""TOTAL_COST"": ""131.800""
+}",True,8.12,False,False,True,False
+mcocr_public_145013hgrpn.jpg,"{
+  ""SELLER"": ""SCTC CÔ THỎ 104 TRẦN PHỤ - CẨM PHẢ"",
+  ""ADDRESS"": ""104 Trần Phú - phường Cẩm Tây - Thành phố Cẩm Phả - Quảng Ninh"",
+  ""TIMESTAMP"": ""10/08/2020(07:39 CH)"",
+  ""TOTAL_COST"": ""10.000đ""
+}",True,7.13,True,True,True,True
+mcocr_public_145013alpyf.jpg,"{
+  ""SELLER"": ""MINIMART ANAN"",
+  ""ADDRESS"": ""Chợ Súi Phu Thệ Gia Lâm"",
+  ""TIMESTAMP"": ""09/08/2020-07:53"",
+  ""TOTAL_COST"": ""345,000""
+}",True,5.44,True,True,True,True
+mcocr_public_145013ywtjf.jpg,"{
+  ""SELLER"": ""MINIMART ANAN"",
+  ""ADDRESS"": ""Chợ Súi Phu Thị Gia Lâm"",
+  ""TIMESTAMP"": ""16/08/2020-16:47"",
+  ""TOTAL_COST"": ""148,000""
+}",True,5.47,True,True,True,False
+mcocr_public_145013blbqm.jpg,"{
+  ""SELLER"": ""MINIMART ANAN"",
+  ""ADDRESS"": ""Chợ Sùi Phủ Thị Gia Lâm"",
+  ""TIMESTAMP"": ""09/08/2020-20:46"",
+  ""TOTAL_COST"": ""63,000""
+}",True,5.42,True,True,True,True
+mcocr_public_145013cdjax.jpg,"{
+  ""SELLER"": ""Co.opMart NGUYEN DINH CHIEU"",
+  ""ADDRESS"": ""168 Nguyen Dinh Chieu"",
+  ""TIMESTAMP"": ""21/05/2020 17:14:18"",
+  ""TOTAL_COST"": ""185,100.00""
+}",True,7.46,False,False,True,False
+mcocr_public_145013coalz.jpg,"{
+  ""SELLER"": ""NHÀ SÁCH GD-TC CẨM PHẢ"",
+  ""ADDRESS"": ""ĐC: 212 Đường Trần Phú-Cẩm Phả"",
+  ""TIMESTAMP"": ""10:05:55 - 15/08/2020"",
+  ""TOTAL_COST"": ""18.000đ""
+}",True,5.94,True,True,True,True
+mcocr_public_145013zufms.jpg,"{
+  ""SELLER"": ""VIM+ QNH 112 Thanh Niên"",
+  ""ADDRESS"": ""Số 112 Thanh Niên, P. Cẩm Thành TP. Cẩm Pha, Quảng Ninh"",
+  ""TIMESTAMP"": ""Ngày bán:15/08/2020 11:02"",
+  ""TOTAL_COST"": ""97.400""
+}",True,6.99,False,True,True,True
+mcocr_public_145013zrrly.jpg,"{
+  ""SELLER"": ""VM+ QNH Số 463 Tô 66 Khu Diêm Thủy"",
+  ""ADDRESS"": ""Số 463, Tô 66, Khu Diêm Thủy P. Cẩm Đồng, TP. Cẩm Phả"",
+  ""TIMESTAMP"": ""15/08/2020 06:07"",
+  ""TOTAL_COST"": ""8.800""
+}",True,7.51,False,False,True,True
+mcocr_public_145013waefm.jpg,"{
+  ""SELLER"": ""NHÀ SÁCH GD-TC CẨM PHẢ"",
+  ""ADDRESS"": ""ĐC: 212 Đường Trần Phú-Cẩm Phả"",
+  ""TIMESTAMP"": ""21:18:37 - 13/08/2020"",
+  ""TOTAL_COST"": ""36.000đ""
+}",True,6.14,True,True,True,False
+mcocr_public_145013njyzj.jpg,"{
+  ""SELLER"": ""Võn QNH 112 Thanh Niên"",
+  ""ADDRESS"": ""Số 112 Thanh Niên, P. Cẩm Thanh TP. Cẩm Phả, Quảng Ninh"",
+  ""TIMESTAMP"": ""10/08/2020 07:36"",
+  ""TOTAL_COST"": ""32.272""
+}",True,6.82,False,False,True,True
+mcocr_public_145013tupze.jpg,"{
+  ""SELLER"": ""MINIMART ANAN"",
+  ""ADDRESS"": ""Chợ Súi Phú Thị Gia Lâm"",
+  ""TIMESTAMP"": ""13/08/2020-10:27"",
+  ""TOTAL_COST"": ""200,000""
+}",True,5.36,True,True,True,True
+mcocr_public_145013dkgbh.jpg,"{
+  ""SELLER"": ""VM+ QNH 1060-1062 Trần Phú"",
+  ""ADDRESS"": ""Số 1060-1062 Đường Trần Phú TP. Cẩm Phả, Quảng Ninh"",
+  ""TIMESTAMP"": ""15/08/2020 11:04"",
+  ""TOTAL_COST"": ""25.600""
+}",True,6.85,False,False,True,True
+mcocr_public_145013emvhs.jpg,"{
+  ""SELLER"": ""CỬA HÀNG NĂM OÁNH"",
+  ""ADDRESS"": ""Thon Phủ Thuy, Xã Phủ Thị, Huyện Gia Lâm, TP Hà Nội"",
+  ""TIMESTAMP"": ""11-08-2020"",
+  ""TOTAL_COST"": ""116,000""
+}",True,7.67,True,True,True,True
+mcocr_public_145013ohrly.jpg,"{
+  ""SELLER"": ""THE COFFEE HOUSE"",
+  ""ADDRESS"": ""14B1 Ngô Tất Tố, Q.Bình Thạnh"",
+  ""TIMESTAMP"": ""16.08.2020 08:51"",
+  ""TOTAL_COST"": ""49 000""
+}",True,6.96,True,True,True,False
+mcocr_public_145013otqcx.jpg,"{
+  ""SELLER"": ""MINIMART ANAN"",
+  ""ADDRESS"": ""Chợ Súi Phù Thị Gia Lân"",
+  ""TIMESTAMP"": ""13/08/2020-01:42"",
+  ""TOTAL_COST"": ""100,010""
+}",True,5.39,True,True,True,True
+mcocr_public_145013laizk.jpg,"{
+  ""SELLER"": ""VM+ QNH Dư án KDC lân biên cọc 6"",
+  ""ADDRESS"": ""ĐA khu DCLB cọc 5, P. Cẩm Sơn TP. Cẩm Pha, T. Quảng Ninh"",
+  ""TIMESTAMP"": ""15/08/2020 11:41"",
+  ""TOTAL_COST"": ""118.000""
+}",True,7.14,False,False,True,True
+mcocr_public_145013rnpjm.jpg,"{
+  ""SELLER"": ""VM+ QNH 1060-1062 Trần Phú"",
+  ""ADDRESS"": ""Số 1060-1062 Đường Trần Phú TP. Cẩm Pha, Quảng Ninh"",
+  ""TIMESTAMP"": ""Ngày:15/08/2020 Thời gian:11:02"",
+  ""TOTAL_COST"": null
+}",True,6.38,False,False,True,True
+mcocr_public_145013qeejy.jpg,"{
+  ""SELLER"": ""VinCommerce"",
+  ""ADDRESS"": ""Tổ 7, Khu Minh Tiến A\nP. Cẩm Bình, TP. Cẩm Pha, QNH"",
+  ""TIMESTAMP"": ""14/08/2020 14:54"",
+  ""TOTAL_COST"": ""12.500""
+}",True,6.03,True,False,True,True
+mcocr_public_145013lxdbt.jpg,"{
+  ""SELLER"": ""NHÀ SÁCH GD-TC CẨM PHẢ"",
+  ""ADDRESS"": ""ĐC: 212 Đường Trần Phú-Cẩm Phả"",
+  ""TIMESTAMP"": ""20:48:26 - 14/08/2020"",
+  ""TOTAL_COST"": ""104.000đ""
+}",True,5.75,True,True,True,True
+mcocr_public_145013dcqda.jpg,"{
+  ""SELLER"": ""VM+ QNH Tô 8 Khu 3B Cẩm Trung"",
+  ""ADDRESS"": ""Tô 8, Khu 3B, P. Cẩm Trung TP. Cẩm Pha, T. Quảng Ninh"",
+  ""TIMESTAMP"": ""12/08/2020 18:20"",
+  ""TOTAL_COST"": ""18.000""
+}",True,7.14,False,False,True,True
+mcocr_public_145013lrksq.jpg,"{
+  ""SELLER"": ""LE CHAMP"",
+  ""ADDRESS"": null,
+  ""TIMESTAMP"": ""31/1/2020 10:50:14AM"",
+  ""TOTAL_COST"": ""11,280,000""
+}",True,6.3,False,True,True,False
+mcocr_public_145013yzczt.jpg,"{
+  ""SELLER"": ""TINH KINH DOANH"",
+  ""ADDRESS"": null,
+  ""TIMESTAMP"": ""07/08/2020 22:11"",
+  ""TOTAL_COST"": ""21.564.448""
+}",True,4.58,False,True,False,False
+mcocr_public_145013drlui.jpg,"{
+  ""SELLER"": ""CỬA HÀNG NĂM OÁNH"",
+  ""ADDRESS"": ""Thôn Phù Thuy, Xã Phù Thi, Huyện Gia Lâm, TP Hà Nội"",
+  ""TIMESTAMP"": ""12-08-2020"",
+  ""TOTAL_COST"": ""82,000""
+}",True,7.58,True,True,True,True
+mcocr_public_145013ckejs.jpg,"{
+  ""SELLER"": ""Co.opMart XA LO HA NOI"",
+  ""ADDRESS"": ""191 Quang Trung Q.9"",
+  ""TIMESTAMP"": ""16/07/2020 18:09:58"",
+  ""TOTAL_COST"": ""87,196.00""
+}",True,6.06,False,False,False,False
+mcocr_public_145013syjan.jpg,"{
+  ""SELLER"": ""NHÀ SÁCH GD-TC CẨM PHẢ"",
+  ""ADDRESS"": ""212 Đường Trần Phú-Cẩm Phả"",
+  ""TIMESTAMP"": ""21:05:55 - 14/08/2020"",
+  ""TOTAL_COST"": ""28.000đ""
+}",True,5.62,True,True,True,True
+mcocr_public_145013lisnd.jpg,"{
+  ""SELLER"": ""CỬA HÀNG NĂM OÁNH"",
+  ""ADDRESS"": ""Thôn Phù Thuy, Xã Phù Thi, Huyện Gia Lâm, TP Hà Nội"",
+  ""TIMESTAMP"": ""11-08-2020"",
+  ""TOTAL_COST"": ""74,000""
+}",True,7.59,False,True,True,False
+mcocr_public_145013bynnh.jpg,"{
+  ""SELLER"": ""CỬA HÀNG NĂM OÁNH"",
+  ""ADDRESS"": ""Thôn Phú Thuy, Xã Phú Thị, Huyện Gia Lâm, TP Hà Nội"",
+  ""TIMESTAMP"": ""12-08-2020"",
+  ""TOTAL_COST"": ""210,000""
+}",True,7.54,True,True,True,False
+mcocr_public_145013nkpao.jpg,"{
+  ""SELLER"": ""VM+ QNH 112 Thanh Niên"",
+  ""ADDRESS"": ""Số 112 Thanh Niên, P. Cẩm Thành TP. Cẩm Phả, Quảng Ninh"",
+  ""TIMESTAMP"": ""15/08/2020 09:16"",
+  ""TOTAL_COST"": ""25.500""
+}",True,6.71,False,False,True,True
+mcocr_public_145013cmeru.jpg,"{
+  ""SELLER"": ""SCRC CÔ THỢ 104 TRẦN PHÚ - CẦM"",
+  ""ADDRESS"": ""104 Trần Phú, phường Cẩm Tây, Thành phố Cẩm"",
+  ""TIMESTAMP"": ""Ngày: 08/08/2020 09:29 CH"",
+  ""TOTAL_COST"": ""125.000đ""
+}",True,6.85,False,False,False,False
+mcocr_public_145013hfxkr.jpg,"{
+  ""SELLER"": ""MINIMART ANAN"",
+  ""ADDRESS"": ""Chợ Súi Phu Thị Gia Lăm"",
+  ""TIMESTAMP"": ""16/08/2020-16:22"",
+  ""TOTAL_COST"": ""311,016""
+}",True,5.4,True,True,True,True
+mcocr_public_145014cmdbw.jpg,"{
+  ""SELLER"": ""THE COFFEE HOUSE"",
+  ""ADDRESS"": ""403 Phan Huy Ích, P.14, Q.Gò Vấp"",
+  ""TIMESTAMP"": ""08/11/2020 09:23"",
+  ""TOTAL_COST"": ""121.000""
+}",True,5.45,False,False,False,False
+mcocr_public_145014kncdk.jpg,"{
+  ""SELLER"": ""MINIMART ANAN"",
+  ""ADDRESS"": ""Chợ Sùi Phù Thị Gia Lâm"",
+  ""TIMESTAMP"": ""16/08/2020-17:26"",
+  ""TOTAL_COST"": ""85,000""
+}",True,5.26,True,True,True,True
+mcocr_public_145014qodwj.jpg,"{
+  ""SELLER"": ""VinCommerce"",
+  ""ADDRESS"": ""Số 463, Tô 66 Khu Diêm Thụy P. Cẩm Đồng, TP. Cẩm Phả"",
+  ""TIMESTAMP"": ""15/08/2020 07:22"",
+  ""TOTAL_COST"": ""9.000""
+}",True,6.28,True,False,True,True
+mcocr_public_145014ynigt.jpg,"{
+  ""SELLER"": ""MINIMART ANAN"",
+  ""ADDRESS"": ""Chợ Súi Phu Thị Gia Lâm"",
+  ""TIMESTAMP"": ""09/08/2020-20:06"",
+  ""TOTAL_COST"": ""296,016""
+}",True,5.32,True,True,True,True
+mcocr_public_145014cfwkp.jpg,"{
+  ""SELLER"": ""CỬA HÀNG NĂM OÁNH"",
+  ""ADDRESS"": ""Thôn Phú Thụy, Xã Phú Thị, Huyện Gia Lâm, TP Hà Nội"",
+  ""TIMESTAMP"": ""12-08-2020"",
+  ""TOTAL_COST"": ""67,600""
+}",True,7.51,True,True,True,True
+mcocr_public_145014mxcxa.jpg,"{
+  ""SELLER"": ""PHỐ MÔ"",
+  ""ADDRESS"": ""Tổ 7 khu Tân Lập 4 - P Cẩm Thủy - Tp.Cẩm Phả - Quảng Ninh"",
+  ""TIMESTAMP"": ""13/08/2020 - 22:04"",
+  ""TOTAL_COST"": ""15.000""
+}",True,5.69,True,True,True,True
+mcocr_public_145014cbkkn.jpg,"{
+  ""SELLER"": ""MINIMART ANAN"",
+  ""ADDRESS"": ""Chợ Súi Phu Thị Gia Lầm"",
+  ""TIMESTAMP"": ""12/08/2020-13:17"",
+  ""TOTAL_COST"": ""142,500""
+}",True,5.37,True,True,True,True
+mcocr_public_145014gjtjf.jpg,"{
+  ""SELLER"": ""MINIMART ANAN"",
+  ""ADDRESS"": ""Chợ Súi Phủ Thị Gia Lầm"",
+  ""TIMESTAMP"": ""09/08/2020-20:15"",
+  ""TOTAL_COST"": ""297,000""
+}",True,5.4,True,True,True,True
+mcocr_public_145014giqwv.jpg,"{
+  ""SELLER"": ""SCTC CƠ THỞ 104 TRẦN PHỦ - CẨM PHẢ"",
+  ""ADDRESS"": ""104 Trần Phú - phường Cẩm Tây Thanh phố Cẩm Phả - Quảng Ninh"",
+  ""TIMESTAMP"": ""10/08/2020 16:16 CH"",
+  ""TOTAL_COST"": ""20.000đ""
+}",True,7.0,False,False,False,False
+mcocr_public_145014nsrnp.jpg,"{
+  ""SELLER"": ""HỒNG THỊ BÁNH HỎA TỔNG HỢP"",
+  ""ADDRESS"": ""Số 3, Lãnh Trung - Cẩm Phả - QN"",
+  ""TIMESTAMP"": ""09/08/2020-19:"",
+  ""TOTAL_COST"": ""20,000""
+}",True,6.61,False,False,False,True
+mcocr_public_145014wcltx.jpg,"{
+  ""SELLER"": ""MINIMART ANAN"",
+  ""ADDRESS"": ""Chợ Sứ Phu Thị Gia Lám"",
+  ""TIMESTAMP"": ""Ngày: 15/08/2020-09:09"",
+  ""TOTAL_COST"": ""110,000""
+}",True,5.58,True,True,False,True
+mcocr_public_145014rzbtj.jpg,"{
+  ""SELLER"": ""Nhà Hàng Aozora Sushi"",
+  ""ADDRESS"": ""153 Thụy Khuê, Quận Tây Hồ, Thành phố Hà Nội"",
+  ""TIMESTAMP"": ""15-08-2020 18:27"",
+  ""TOTAL_COST"": ""505,000đ""
+}",True,7.69,True,True,True,True
+mcocr_public_145014emqom.jpg,"{
+  ""SELLER"": ""MINIMART ANAN"",
+  ""ADDRESS"": ""Chợ Sứ Phú Thị Gia Lâm"",
+  ""TIMESTAMP"": ""16/08/2020-17:38"",
+  ""TOTAL_COST"": ""281,000""
+}",True,5.3,True,True,True,True
+mcocr_public_145014nwfmm.jpg,"{
+  ""SELLER"": ""MINIMART ANAN"",
+  ""ADDRESS"": ""Chợ Sứ Phú Thị Gia Lam"",
+  ""TIMESTAMP"": ""Ngày: 16/08/2020-08:33"",
+  ""TOTAL_COST"": ""264.500""
+}",True,5.47,True,True,True,True
+mcocr_public_145014jgtbj.jpg,"{
+  ""SELLER"": ""VM+ QNH 1080-1082 Trần Phú"",
+  ""ADDRESS"": ""Số 1060-1062 Đường Trần Phú TP. Cẩm Phả, Quảng Ninh"",
+  ""TIMESTAMP"": ""15/08/2020 07:47"",
+  ""TOTAL_COST"": ""14.208""
+}",True,6.87,False,False,True,False
+mcocr_public_145014ytzcj.jpg,"{
+  ""SELLER"": ""VM+ QNH 590 Trần Phú"",
+  ""ADDRESS"": ""Số 590 Trần Phú, P. Cẩm Thụy TP. Cẩm Phả, Quảng Ninh"",
+  ""TIMESTAMP"": ""15/08/2020 09:36"",
+  ""TOTAL_COST"": ""48.000""
+}",True,6.53,False,False,True,True
+mcocr_public_145014tetea.jpg,"{
+  ""SELLER"": ""CỬA HÀNG NĂM OÁNH"",
+  ""ADDRESS"": ""Thôn Phu Thuy, Xã Phu Thi, Huyện Gia Lâm, TP Hà Nội"",
+  ""TIMESTAMP"": ""11-08-2020"",
+  ""TOTAL_COST"": ""35,500""
+}",True,7.58,True,True,True,False
+mcocr_public_145014noddg.jpg,"{
+  ""SELLER"": ""MINIMART ANAN"",
+  ""ADDRESS"": ""Chợ Súi Phu Thị Gia Lám"",
+  ""TIMESTAMP"": ""13/08/2020-18:32"",
+  ""TOTAL_COST"": ""165,000""
+}",True,5.41,True,True,True,True
+mcocr_public_145014wgimk.jpg,"{
+  ""SELLER"": ""VCB - 134 Lê Lợi"",
+  ""ADDRESS"": ""134 Lê Lợi"",
+  ""TIMESTAMP"": ""11/07/2020 10:21"",
+  ""TOTAL_COST"": ""295,000""
+}",True,6.79,True,False,True,False
+mcocr_public_145014pmcli.jpg,"{
+  ""SELLER"": ""MINIMART ANAN"",
+  ""ADDRESS"": ""Chợ Sùi Phủ Thị Gia Lâm"",
+  ""TIMESTAMP"": ""16/08/2020-16:54"",
+  ""TOTAL_COST"": ""92,250""
+}",True,5.31,True,True,True,True
+mcocr_public_145014elcju.jpg,"{
+  ""SELLER"": ""VM Pham Ngoc Thach"",
+  ""ADDRESS"": ""TTTM Vincom Số 2 Phạm Ngọc Thạch P Trung Tự, Q Đống Đa, TP Hà Nội"",
+  ""TIMESTAMP"": ""14/08/2020 15:33"",
+  ""TOTAL_COST"": ""184.500""
+}",True,8.01,False,False,True,False
+mcocr_public_145014lukeo.jpg,"{
+  ""SELLER"": ""MINIMART ANAN"",
+  ""ADDRESS"": ""Chợ Súi Phú Thị Gia Lâm"",
+  ""TIMESTAMP"": ""12/08/2020-14:37"",
+  ""TOTAL_COST"": ""25,000""
+}",True,5.25,True,True,True,True
+mcocr_public_145014wmrqi.jpg,"{
+  ""SELLER"": ""Co.opMart HAU GIANG"",
+  ""ADDRESS"": ""198 Đường Hậu Giang, Quận 6, Hồ Chí Minh"",
+  ""TIMESTAMP"": ""21/05/2020 11:53:16"",
+  ""TOTAL_COST"": ""748,600.00""
+}",True,7.7,False,False,False,True
+mcocr_public_145014ldvxl.jpg,"{
+  ""SELLER"": ""NHÀ SÁCH GD-TC CẨM PHẢ"",
+  ""ADDRESS"": ""212 Đường Trần Phú-Cẩm Phả"",
+  ""TIMESTAMP"": ""08:26:41 - 15/08/2020"",
+  ""TOTAL_COST"": ""7.000đ""
+}",True,5.59,True,True,True,True
+mcocr_public_145014zxrle.jpg,"{
+  ""SELLER"": ""MINIMART ANAN"",
+  ""ADDRESS"": ""Chợ Súi Phú Thị Gia Lâm"",
+  ""TIMESTAMP"": ""09/08/2020-17:18"",
+  ""TOTAL_COST"": ""180,000""
+}",True,5.27,True,True,True,True
+mcocr_public_145014ndurw.jpg,"{
+  ""SELLER"": ""NHÀ SẠCH GD-TC CẨM PHẢ"",
+  ""ADDRESS"": ""ĐC: 212 Đường Trần Phú-Cẩm Phả"",
+  ""TIMESTAMP"": ""Thời gian:10/28/20 - 11/08/2020"",
+  ""TOTAL_COST"": ""5.000đ""
+}",True,6.59,True,True,False,False
+mcocr_public_145014gvogn.jpg,"{
+  ""SELLER"": ""Siêu thị thú cưng PET YÊU"",
+  ""ADDRESS"": ""118 Nơ Trang Long - Phường 14 - Quận Bình Thạnh, Hồ Chí Minh"",
+  ""TIMESTAMP"": ""Ngày 17 tháng 08 năm 2020"",
+  ""TOTAL_COST"": ""63,000""
+}",True,7.87,True,True,True,True
+mcocr_public_145014epcqx.jpg,"{
+  ""SELLER"": ""MINIMART ANAN"",
+  ""ADDRESS"": ""Chợ Súi Phú Thọ Gia Lâm"",
+  ""TIMESTAMP"": ""16/08/2020-17:19"",
+  ""TOTAL_COST"": ""143,000""
+}",True,5.33,True,True,True,True
+mcocr_public_145014urapv.jpg,"{
+  ""SELLER"": ""Guitar Cafe"",
+  ""ADDRESS"": ""28 Phan Chu Trinh, Hiệp Phú, Quận 9, Hồ"",
+  ""TIMESTAMP"": ""Ngày 10/08/2020"",
+  ""TOTAL_COST"": ""125,000""
+}",True,5.34,True,True,False,True
+mcocr_public_145014xajzl.jpg,"{
+  ""SELLER"": ""CỬA HÀNG NÂM OÁNH"",
+  ""ADDRESS"": ""Thôn Phù Thuy, Xã Phù Thị, Huyện Gia Lam, TP Hà Nội"",
+  ""TIMESTAMP"": ""10-08-2020"",
+  ""TOTAL_COST"": ""96,750""
+}",True,6.0,True,True,True,False
+mcocr_public_145014awxdd.jpg,"{
+  ""SELLER"": ""Saigon Co.op"",
+  ""ADDRESS"": ""Tang 1,SH42 - Toa K3,Cong trinh chung cu ket hop dich vu tren o dat H-CT2 thuoc Du an Dau tu xay dung Khu nha o Hi Brand tai Khu do thi moi Van Phu, P. Phu La, Q. Ha Dong, Tp Ha Noi"",
+  ""TIMESTAMP"": ""19/09/2019 18:15:14"",
+  ""TOTAL_COST"": ""50,000.00""
+}",True,11.7,False,True,True,False
+mcocr_public_145014eamas.jpg,"{
+  ""SELLER"": ""BẾP 5 CẦM TÂY - CẦM PHẢ - QN"",
+  ""ADDRESS"": ""BẾP 5 CẦM TÂY - CẦM PHẢ - QN"",
+  ""TIMESTAMP"": ""Ngày: 000BBB2212008002599"",
+  ""TOTAL_COST"": ""518.900""
+}",True,8.93,False,False,False,True
+mcocr_public_145014nhvqt.jpg,"{
+  ""SELLER"": ""Nhà Hàng Aozora Sushi"",
+  ""ADDRESS"": ""153 Thụy Khue, Quận Tây Hồ, Thành phố Hà Nội"",
+  ""TIMESTAMP"": ""14-08-2020 21:56"",
+  ""TOTAL_COST"": ""1,430,000đ""
+}",True,6.46,True,True,True,True
+mcocr_public_145014zgsjb.jpg,"{
+  ""SELLER"": ""MINIMART ANAN"",
+  ""ADDRESS"": ""Chợ Sủi Phú Thị Gia Lâm"",
+  ""TIMESTAMP"": ""Ngày: 12/08/2020-12:23"",
+  ""TOTAL_COST"": ""100,000""
+}",True,5.59,True,True,True,True
+mcocr_public_145014dplaq.jpg,"{
+  ""SELLER"": ""THỨC COFFEE"",
+  ""ADDRESS"": ""22 Quang Trung, P10, Gò Vấp"",
+  ""TIMESTAMP"": ""21.04.2019"",
+  ""TOTAL_COST"": ""35 000""
+}",True,6.65,False,True,True,True
+mcocr_public_145014vymtd.jpg,"{
+  ""SELLER"": ""MINIMART ANAN"",
+  ""ADDRESS"": ""Chợ Súi Phu Thị Gia Lăm"",
+  ""TIMESTAMP"": ""12/08/2020-14:19"",
+  ""TOTAL_COST"": ""47,500""
+}",True,5.33,True,True,True,True
+mcocr_public_145014sftbp.jpg,"{
+  ""SELLER"": ""NHÀ SÁCH GD-TC CẨM PHẢ"",
+  ""ADDRESS"": ""BC: 212 Đường Trần Phú-Cẩm Phả"",
+  ""TIMESTAMP"": ""08:49:15 - 11/08/2020"",
+  ""TOTAL_COST"": ""10.000đ""
+}",True,6.23,True,True,True,True
+mcocr_public_145014bphyw.jpg,"{
+  ""SELLER"": ""VIMMART"",
+  ""ADDRESS"": ""SỐ 1060 1062 THÁNH PHÚ, P.C"",
+  ""TIMESTAMP"": ""13/08/2020 15:57:03"",
+  ""TOTAL_COST"": ""498.467 Đ""
+}",True,5.53,False,False,False,True
+mcocr_public_145014phbcu.jpg,"{
+  ""SELLER"": ""Saigon Co.op"",
+  ""ADDRESS"": ""Tang 1,SH42 - Toa K3,Cong trinh chung cu ket hop dich vu tren o dat H-CT2 thuoc Du an Dau tu xay dung Khu nha o Hi Brand tai Khu do thi moi Van Phu, P. Phu La, Q. Ha Dong, Tp Ha Noi"",
+  ""TIMESTAMP"": ""17/09/2019 11:35:49"",
+  ""TOTAL_COST"": ""23,000.00""
+}",True,11.7,False,True,True,True
+mcocr_public_145014slmit.jpg,"{
+  ""SELLER"": ""VinCommerce"",
+  ""ADDRESS"": ""VH+ QNH T6 7, Khu Minh Tiến A T6 7, Khu Minh Tiến A P. Cẩm Bình, TP. Cẩm Phả, QNH 02471066866-51561"",
+  ""TIMESTAMP"": ""12/08/2020 11:25"",
+  ""TOTAL_COST"": ""4.424""
+}",True,7.51,True,True,True,True
+mcocr_public_145014ebdtm.jpg,"{
+  ""SELLER"": ""MINIMART ANAN"",
+  ""ADDRESS"": ""Chợ Súi Phu Thị Gia Lân"",
+  ""TIMESTAMP"": ""11/08/2020-18:42"",
+  ""TOTAL_COST"": ""249,000""
+}",True,5.39,True,True,True,True
+mcocr_public_145014tvfga.jpg,"{
+  ""SELLER"": ""VM+ QNH T6 7, Khu Minh Tiến A"",
+  ""ADDRESS"": ""T6 7, Khu Minh Tiến A P. Cẩm Bình, TP. Cẩm Phả, QNH"",
+  ""TIMESTAMP"": ""Ngày:13/08/2020 Thời gian:17:31"",
+  ""TOTAL_COST"": null
+}",True,6.15,False,False,True,True
+mcocr_public_145014eyfwj.jpg,"{
+  ""SELLER"": ""BOOKS' n COFFEE"",
+  ""ADDRESS"": ""nhà nam"",
+  ""TIMESTAMP"": ""14/08/2020 21:04:24"",
+  ""TOTAL_COST"": ""39,000""
+}",True,6.51,True,False,True,False
+mcocr_public_145014csmbn.jpg,"{
+  ""SELLER"": ""MINIMART ANAN"",
+  ""ADDRESS"": ""Chợ Súi Phu Thị Gia Lam"",
+  ""TIMESTAMP"": ""12/08/2020-13:00"",
+  ""TOTAL_COST"": ""75,000""
+}",True,5.34,True,True,True,True
+mcocr_public_145014uabqc.jpg,"{
+  ""SELLER"": ""SCTC CỔ THỔ 104 TRẦN PHÚ - CẨM PHẢ"",
+  ""ADDRESS"": ""104 Trần Phú phường Tây Thành phố Cẩm Phả - Quảng Ninh"",
+  ""TIMESTAMP"": ""09/08/2020 (09:04 CH)"",
+  ""TOTAL_COST"": ""70.000đ""
+}",True,7.15,True,True,True,True
+mcocr_public_145014avuac.jpg,"{
+  ""SELLER"": ""VinCommerce"",
+  ""ADDRESS"": ""Số 463, Tô 68, Khu Diêm Thủy P. Cẩm Đồng, TP. Cẩm Phả"",
+  ""TIMESTAMP"": ""15/08/2020 11:07"",
+  ""TOTAL_COST"": ""22.000""
+}",True,6.42,True,False,True,True
+mcocr_public_145014mpsud.jpg,"{
+  ""SELLER"": ""VM+ QNH 88 Trần Phú"",
+  ""ADDRESS"": ""Số 86 Đường Trần Phú, P. Cẩm Tây TP Cẩm Pha, T. Quảng Ninh."",
+  ""TIMESTAMP"": ""09/08/2020 18:04"",
+  ""TOTAL_COST"": null
+}",True,6.35,False,False,True,True
+mcocr_public_145014zncnq.jpg,"{
+  ""SELLER"": ""CỬA HÀNG NĂM OÁNH"",
+  ""ADDRESS"": ""Thôn Phù Thuy, Xã Phù Thi, Huyện Gia Lâm, TP Hà Nội"",
+  ""TIMESTAMP"": ""11-08-2020"",
+  ""TOTAL_COST"": ""126,000""
+}",True,7.76,True,True,True,False
+mcocr_public_145014hyfyd.jpg,"{
+  ""SELLER"": ""VINMART"",
+  ""ADDRESS"": ""70 Đ. NHÀ HÀ T. CẦM THƯNG, T"",
+  ""TIMESTAMP"": ""13/08/2020"",
+  ""TOTAL_COST"": ""600.000 đ""
+}",True,4.9,False,False,False,True
+mcocr_public_145014rfvhh.jpg,"{
+  ""SELLER"": ""VIM+ - QNH 86 Trần Phú"",
+  ""ADDRESS"": ""Số 86 Đường Trần Phú, P. Cẩm Tàu TP Cẩm Phả, T. Quảng Ninh."",
+  ""TIMESTAMP"": ""10/08/2020 09:35"",
+  ""TOTAL_COST"": ""-159.060""
+}",True,6.75,False,True,True,False
+mcocr_public_145014ywhyw.jpg,"{
+  ""SELLER"": ""MINIMART ANAN"",
+  ""ADDRESS"": ""Chợ Sứ Phủ Thị Gia Lâm"",
+  ""TIMESTAMP"": ""Ngày: 11/08/2020-20:57"",
+  ""TOTAL_COST"": ""62,500""
+}",True,5.51,True,True,True,True
+mcocr_public_145014irdem.jpg,"{
+  ""SELLER"": ""CÂM PHA QUẢNG MINH"",
+  ""ADDRESS"": ""TƯ 9 KHU 3B P CÂM TRƯNG"",
+  ""TIMESTAMP"": ""20-05-2020"",
+  ""TOTAL_COST"": ""938795""
+}",True,5.09,False,False,True,False
+mcocr_public_145014wzcxq.jpg,"{
+  ""SELLER"": ""VinCommerce"",
+  ""ADDRESS"": ""Số 463, Tô 66 Khu Diêm Thụy P. Cẩm Đồng, TP. Cẩm Phả"",
+  ""TIMESTAMP"": ""15/08/2020 07:22"",
+  ""TOTAL_COST"": ""9.000""
+}",True,6.36,True,False,True,True
+mcocr_public_145014ojudj.jpg,"{
+  ""SELLER"": ""MINIMART ANAN"",
+  ""ADDRESS"": ""Chợ Súi Phủ Thị Gia Lám"",
+  ""TIMESTAMP"": ""13/08/2020-17:38"",
+  ""TOTAL_COST"": ""58,000""
+}",True,5.36,True,True,True,True
+mcocr_public_145014bcbgu.jpg,"{
+  ""SELLER"": ""Co.opMart HAU GIANG"",
+  ""ADDRESS"": ""188 Hau Giang, P.6, Q.6, TpHCM"",
+  ""TIMESTAMP"": ""21/05/2020 10:12:09"",
+  ""TOTAL_COST"": ""945,300.00""
+}",True,7.98,False,True,False,False
+mcocr_public_145014bymkd.jpg,"{
+  ""SELLER"": ""MINIMART ANAN"",
+  ""ADDRESS"": ""Chợ Súi Phủ Thị Gia Lầm"",
+  ""TIMESTAMP"": ""09/08/2020-21:20"",
+  ""TOTAL_COST"": ""49,002""
+}",True,5.38,True,True,True,True
+mcocr_public_145014etdhs.jpg,"{
+  ""SELLER"": ""Vinh+ My Binh"",
+  ""ADDRESS"": ""Tầng 1, nhà CT9 KDT My Binh P. Mê Trì, Q. Nam Từ Liêm, HN"",
+  ""TIMESTAMP"": ""14/08/2020 18:25"",
+  ""TOTAL_COST"": ""186.033""
+}",True,8.25,False,False,True,True
+mcocr_public_145014zfite.jpg,"{
+  ""SELLER"": ""VIM+ QH1 TỔ 8 Khu 3B Cẩm Trung"",
+  ""ADDRESS"": ""Tổ 8, Khu 3B, P. Cẩm Trung TP. Cẩm Phả, T. Quảng Ninh"",
+  ""TIMESTAMP"": ""13/08/2020 10:04"",
+  ""TOTAL_COST"": ""35.000""
+}",True,6.83,False,False,True,True
+mcocr_public_145014ekshr.jpg,"{
+  ""SELLER"": ""VinCommerce"",
+  ""ADDRESS"": ""ĐA khu DCLB coc 6, P. Cẩm Sơn TP. Cẩm Phả, T. Quảng Ninh"",
+  ""TIMESTAMP"": ""14/08/2020 19:10"",
+  ""TOTAL_COST"": ""20.000""
+}",True,6.15,True,False,True,True
+mcocr_public_145014xpuhm.jpg,"{
+  ""SELLER"": ""Vina+ QNH Tô 8 Khu 3B Cẩm Trung"",
+  ""ADDRESS"": ""Tô 8, Khu 3B, P. Cẩm Trung TP. Cẩm Pha, T. Quảng Ninh"",
+  ""TIMESTAMP"": ""12/08/2020 21:44"",
+  ""TOTAL_COST"": ""22.000""
+}",True,6.72,False,False,True,True
+mcocr_public_145014wywkr.jpg,"{
+  ""SELLER"": ""VM+ QNH Tô 7, Khu Minh Tiến A"",
+  ""ADDRESS"": ""Tô 7, Khu Minh Tiến A P. Cẩm Bình, TP. Cẩm Pha, QNH"",
+  ""TIMESTAMP"": ""15/08/2020 06:58"",
+  ""TOTAL_COST"": ""42.000""
+}",True,6.79,False,False,True,True
+mcocr_public_145014euevz.jpg,"{
+  ""SELLER"": ""VINMART TỔ 7, Khu Minh Tiến A"",
+  ""ADDRESS"": ""Tổ 7, Khu Minh Tiến A P. Cẩm Bình TP. Cẩm Phả, QNHH"",
+  ""TIMESTAMP"": ""13/08/2020 12:50"",
+  ""TOTAL_COST"": ""22.000""
+}",True,6.29,False,False,True,True
+mcocr_public_145014ghnst.jpg,"{
+  ""SELLER"": ""MINIMART ANAN"",
+  ""ADDRESS"": ""Chợ Sùi Phú Thị Gia Lâm"",
+  ""TIMESTAMP"": ""13/08/2020-18:12"",
+  ""TOTAL_COST"": ""58,000""
+}",True,5.23,True,True,True,False
+mcocr_public_145014tpwuk.jpg,"{
+  ""SELLER"": ""SCTC CÔ THÔ 104 TRẦN PHÚ - CẨM PHA"",
+  ""ADDRESS"": ""104 Trần Phú, phường Cẩm Tây, Thành phố Cẩm Phả, Quảng Ninh"",
+  ""TIMESTAMP"": ""08/08/2020 08:35:CH. 08:35 (1)"",
+  ""TOTAL_COST"": ""85.000đ""
+}",True,7.7,False,False,False,False
+mcocr_public_145014kbcho.jpg,"{
+  ""SELLER"": ""ViniCommerce"",
+  ""ADDRESS"": ""Tổ 7, Khu Minh Tiến A\nP. Cẩm Bình, TP. Cẩm Phả, QNH"",
+  ""TIMESTAMP"": ""Ngày:12/08/2020\nThời gian:20:56"",
+  ""TOTAL_COST"": null
+}",True,5.73,True,False,True,True
+mcocr_public_145014yibwb.jpg,"{
+  ""SELLER"": ""SCTC CÔ THỔ 104 TRẦN PHÚ - CẦM"",
+  ""ADDRESS"": ""104 Trần Phú - phường Cẩm Tàу - Thanh phố Cẩm"",
+  ""TIMESTAMP"": ""Ngày: 10/08/2020"",
+  ""TOTAL_COST"": ""180.000đ""
+}",True,6.72,False,False,False,True
+mcocr_public_145014depsq.jpg,"{
+  ""SELLER"": ""CỬA HÀNG NÂM OÁNH"",
+  ""ADDRESS"": ""Thôn Phù Thuy, Xã Phù Thi, Huyện Gia Lâm, TP Hà Nội"",
+  ""TIMESTAMP"": ""11-08-2020"",
+  ""TOTAL_COST"": ""22,300""
+}",True,6.07,True,True,True,False
+mcocr_public_145014ufyxi.jpg,"{
+  ""SELLER"": ""SIÊU THỊ BẠCH HOA TỔNG HỢP"",
+  ""ADDRESS"": ""269 CẦN THƠ - CẦN PHỔ - CẦN THƠ"",
+  ""TIMESTAMP"": ""Ngày: 00082212008002601"",
+  ""TOTAL_COST"": ""500000""
+}",True,7.21,True,False,False,False
+mcocr_public_145014xzqlh.jpg,"{
+  ""SELLER"": ""Vinh Commerce"",
+  ""ADDRESS"": ""Vinh Commerce T6, Khu Minh Tiến A T6, Khu Minh Tiến A P. Cẩm Bình, TP. Cẩm Pha, QH 02471066366-51561"",
+  ""TIMESTAMP"": ""Ngày:15/08/2020 Thời gian:09:17"",
+  ""TOTAL_COST"": null
+}",True,7.45,True,False,True,True
+mcocr_public_145014idfgg.jpg,"{
+  ""SELLER"": ""PHỞ MƠ"",
+  ""ADDRESS"": ""Tổ 7 khu Tân Lập 4 - P.Cẩm Thủy - Tp.Cẩm Phả - Quảng Ninh"",
+  ""TIMESTAMP"": ""13/08/2020 - 21:51"",
+  ""TOTAL_COST"": ""30,000""
+}",True,5.75,False,True,True,True
+mcocr_public_145014wgexm.jpg,"{
+  ""SELLER"": ""MINIMART ANAN"",
+  ""ADDRESS"": ""Chợ Súi Phu Thị Gia Lám"",
+  ""TIMESTAMP"": ""12/08/2020-14:25"",
+  ""TOTAL_COST"": ""172,000""
+}",True,5.44,True,True,True,True
+mcocr_public_145014toiko.jpg,"{
+  ""SELLER"": ""VM+ QNH Tô 7, Khu Minh Tiến A"",
+  ""ADDRESS"": ""Tô 7, Khu Minh Tiến A P. Cẩm Bình, TP. Cẩm Pha, QH"",
+  ""TIMESTAMP"": ""14/08/2020 12:32"",
+  ""TOTAL_COST"": ""51.900""
+}",True,6.73,False,False,True,True
+mcocr_public_145014otrlb.jpg,"{
+  ""SELLER"": ""MINIMART ANAN"",
+  ""ADDRESS"": ""Chợ Súi Phu Thị Gia Lâm"",
+  ""TIMESTAMP"": ""13/08/2020-18:18"",
+  ""TOTAL_COST"": ""651,000""
+}",True,5.46,True,True,True,True
+mcocr_public_145014epvwk.jpg,"{
+  ""SELLER"": ""VM+ QNH 1060-1062 Trần Phú"",
+  ""ADDRESS"": ""Số 1060-1062 Đường Trần Phú TP. Cẩm Phả, Quảng Ninh"",
+  ""TIMESTAMP"": ""Ngày:07/08/2020 Thời gian:11:57"",
+  ""TOTAL_COST"": null
+}",True,6.41,False,False,True,True
+mcocr_public_145014pkgap.jpg,"{
+  ""SELLER"": ""MINIMART ANAN"",
+  ""ADDRESS"": ""Chợ Sỏi Phu Thê Gia Lam"",
+  ""TIMESTAMP"": ""09/08/2020-16 29"",
+  ""TOTAL_COST"": ""218,016""
+}",True,5.32,True,True,True,False
+mcocr_public_145014ubwmd.jpg,"{
+  ""SELLER"": ""THE COFFEE HOUSE"",
+  ""ADDRESS"": ""403 Phan Huy Ich, P.14, Q.Gò Vấp"",
+  ""TIMESTAMP"": ""02.10.2020 12:14"",
+  ""TOTAL_COST"": ""32.000""
+}",True,5.35,True,True,False,False
+mcocr_public_145014qcume.jpg,"{
+  ""SELLER"": ""NHÀ SÁCH GD-TC CẨM PHẢ"",
+  ""ADDRESS"": ""ĐC: 212 Đường Trần Phú-Cẩm Phả"",
+  ""TIMESTAMP"": ""19:50:33 - 14/08/2020"",
+  ""TOTAL_COST"": ""20.000đ""
+}",True,5.69,True,True,True,False
+mcocr_public_145014futkh.jpg,"{
+  ""SELLER"": ""MINIMART ANAN"",
+  ""ADDRESS"": ""Chy Súl Phủ Thì Gia Lăm"",
+  ""TIMESTAMP"": ""10/08/2020-18:02"",
+  ""TOTAL_COST"": ""62,500""
+}",True,5.44,True,False,True,True
+mcocr_public_145014yjdpq.jpg,"{
+  ""SELLER"": ""THỨC COFFEE"",
+  ""ADDRESS"": ""22 Quang Trung, P10, Gò Vấp"",
+  ""TIMESTAMP"": ""17.03.2019 15:04"",
+  ""TOTAL_COST"": ""80 000""
+}",True,6.4,True,True,False,True
+mcocr_public_145014jiwoe.jpg,"{
+  ""SELLER"": ""VM+ QNH Tô 8 Khu 3B Cẩm Trung"",
+  ""ADDRESS"": ""Tô 8, Khu 3B, P. Cẩm Trung TP. Cẩm Pha, T. Quảng Ninh"",
+  ""TIMESTAMP"": ""15/08/2020 09:47"",
+  ""TOTAL_COST"": ""22.409""
+}",True,7.18,False,False,True,True
+mcocr_public_145014qwikh.jpg,"{
+  ""SELLER"": ""VinCommerce"",
+  ""ADDRESS"": ""Số 1C80-1082 Đường Trần Phú TP: Cẩm Pha, Quảng Ninh"",
+  ""TIMESTAMP"": ""12/08/2020 18:17"",
+  ""TOTAL_COST"": ""21.277""
+}",True,5.54,True,False,True,True
+mcocr_public_145014zjcdx.jpg,"{
+  ""SELLER"": ""CỬA HÀNG NĂM OÁNH"",
+  ""ADDRESS"": ""Thôn Phù Thuy, Xã Phú Thị, Huyện Gia Lâm, TP Hà Nội"",
+  ""TIMESTAMP"": ""11-08-2020"",
+  ""TOTAL_COST"": ""215,000""
+}",True,7.61,True,True,True,False
+mcocr_public_145014sncle.jpg,"{
+  ""SELLER"": ""KFC BIG C VINH"",
+  ""ADDRESS"": ""So 2, Quang Trung, TP Vinh, Nghe"",
+  ""TIMESTAMP"": ""15 Aug 20 19:12:07"",
+  ""TOTAL_COST"": ""51,000""
+}",True,7.04,False,False,True,False
+mcocr_public_145014ybclw.jpg,"{
+  ""SELLER"": ""VIM+ QINH Duy ăn KDC lân tiện cọc 5"",
+  ""ADDRESS"": ""DA khu DCLB cọc 5, P. Cẩm Sơn TP. Cẩm Pha, T. Quảng Ninh"",
+  ""TIMESTAMP"": ""12/08/2020 17:13"",
+  ""TOTAL_COST"": ""42.543""
+}",True,6.8,False,False,True,True
+mcocr_public_145014snrrj.jpg,"{
+  ""SELLER"": ""NHÀ SÁCH GD-TC CẨM PHẢ"",
+  ""ADDRESS"": ""ĐC. 212 Đường Trần Phú-Cẩm Phả"",
+  ""TIMESTAMP"": ""21:43:39 - 14/08/2020"",
+  ""TOTAL_COST"": ""75.000đ""
+}",True,5.87,True,True,True,True
+mcocr_public_145014uwjom.jpg,"{
+  ""SELLER"": ""MINIMART ANAN"",
+  ""ADDRESS"": ""Chợ Súi Phủ Thị Gia Lâm"",
+  ""TIMESTAMP"": ""15/08/2020-14:50"",
+  ""TOTAL_COST"": ""232,008""
+}",True,5.49,True,True,True,True
+mcocr_public_145014fhfxn.jpg,"{
+  ""SELLER"": ""NHÀ SÁCH GD-TC CẨM PHẢ"",
+  ""ADDRESS"": ""ĐC: 212 Đường Trần Phú-Cẩm Phả"",
+  ""TIMESTAMP"": ""08:02:24 - 14/08/2020"",
+  ""TOTAL_COST"": ""20.000đ""
+}",True,6.26,True,True,True,True
+mcocr_public_145014dhkqp.jpg,"{
+  ""SELLER"": ""PHỞ MÔ"",
+  ""ADDRESS"": ""Tổ 7 khu Tân Lập 4 - P.Cẩm Thủy - Tp.Cẩm Phả - Quảng Ninh"",
+  ""TIMESTAMP"": ""13/08/2020 - 20:27"",
+  ""TOTAL_COST"": ""10.000""
+}",True,5.78,False,True,False,True
+mcocr_public_145014fcvez.jpg,"{
+  ""SELLER"": ""VINA QNH TỔ 7. Khu Minh Tiến A"",
+  ""ADDRESS"": ""P. Cẩm Bình, TP. Cẩm Pha, QNH"",
+  ""TIMESTAMP"": ""14/08/2020 16:32"",
+  ""TOTAL_COST"": ""55.400""
+}",True,6.1,False,False,True,True
+mcocr_public_145014pcsfj.jpg,"{
+  ""SELLER"": ""VM+ QNH 1080-1082 Trần Phú"",
+  ""ADDRESS"": ""Số 1080-1082 Đường Trần Phú TP. Cẩm Pha, Quảng Ninh"",
+  ""TIMESTAMP"": ""13/08/2020 18:44"",
+  ""TOTAL_COST"": ""43.200""
+}",True,6.41,False,False,True,False
+mcocr_public_145014huwgv.jpg,"{
+  ""SELLER"": ""MINIMART ANAN"",
+  ""ADDRESS"": ""Chợ Súi Phù Thị Gia Lâm"",
+  ""TIMESTAMP"": ""13/08/2020-08:57"",
+  ""TOTAL_COST"": ""103,000""
+}",True,5.37,True,True,True,True
+mcocr_public_145014zsdex.jpg,"{
+  ""SELLER"": ""THỨC COFFEE"",
+  ""ADDRESS"": ""22 Quang Trung, P10, Gò Vấp"",
+  ""TIMESTAMP"": ""24.03.2019 09.09"",
+  ""TOTAL_COST"": ""32 000""
+}",True,6.39,True,True,True,False
+mcocr_public_145014kolbk.jpg,"{
+  ""SELLER"": ""CỬA HÀNG NĂM OÁNH"",
+  ""ADDRESS"": ""Thôn Phù Thuy, Xã Phù Thi, Huyện Gia Lâm, TP Hà Nội"",
+  ""TIMESTAMP"": ""12-08-2020"",
+  ""TOTAL_COST"": ""79,295""
+}",True,7.55,True,True,True,True
+mcocr_public_145014owkmp.jpg,"{
+  ""SELLER"": ""VinCommerce"",
+  ""ADDRESS"": ""TP. Cần Phố, Quảng Ninh"",
+  ""TIMESTAMP"": ""12/08/2020 20:39"",
+  ""TOTAL_COST"": ""126.300""
+}",True,4.68,True,False,True,True
+mcocr_public_145014vjcbu.jpg,"{
+  ""SELLER"": ""MINIMART ANAN"",
+  ""ADDRESS"": ""Chợ Súi Phú Thị Gia Lâm"",
+  ""TIMESTAMP"": ""13/08/2020-16:10"",
+  ""TOTAL_COST"": ""24,000""
+}",True,5.29,True,True,True,True
+mcocr_public_145014vauus.jpg,"{
+  ""SELLER"": ""VinCommerce"",
+  ""ADDRESS"": ""VM+ QNH Tô 7, Khu Minh Tiến A Tô 7, Khu Minh Tiến A P. Cẩm Bình, TP. Cẩm Pha, QNH"",
+  ""TIMESTAMP"": ""11/08/2020 11:20"",
+  ""TOTAL_COST"": ""19.000""
+}",True,6.91,True,True,True,True
+mcocr_public_145014hmdtg.jpg,"{
+  ""SELLER"": ""SCTC CÔ THƠ 104 TRẦN PHÚ - CẨM PHÁ"",
+  ""ADDRESS"": ""104 Trần Phú phường Cẩm Tây - Thành phố Cẩm Phả - Quảng Ninh"",
+  ""TIMESTAMP"": ""09/08/2020 (07:57 CH - 07:57 CH)"",
+  ""TOTAL_COST"": ""85.000đ""
+}",True,7.89,True,True,True,True
+mcocr_public_145014irdab.jpg,"{
+  ""SELLER"": ""MINIMART ANAN"",
+  ""ADDRESS"": ""Chợ Sùi Phu Thị Gia Lâm"",
+  ""TIMESTAMP"": ""16/08/2020-17:18"",
+  ""TOTAL_COST"": ""127,000""
+}",True,5.41,True,True,True,True
+mcocr_public_145014gkruw.jpg,"{
+  ""SELLER"": ""VinCommerce"",
+  ""ADDRESS"": ""Số 81A, đường Xuân Diệu, P. Quan An, Q. Tây Hồ, Hà Nội"",
+  ""TIMESTAMP"": ""15/08/2020 12:09"",
+  ""TOTAL_COST"": ""39.050""
+}",True,7.51,True,False,True,True
+mcocr_public_145014kvcfd.jpg,"{
+  ""SELLER"": ""VM+ ONH 1080-1062 Trần Phú"",
+  ""ADDRESS"": ""Số 1080-1062 Đường Trần Phú TP. Cẩm Phả, Quảng Ninh"",
+  ""TIMESTAMP"": ""13/08/2020 18:53"",
+  ""TOTAL_COST"": ""13.000""
+}",True,6.51,False,False,True,True
+mcocr_public_145014ofqlt.jpg,"{
+  ""SELLER"": ""VIMHART"",
+  ""ADDRESS"": ""TỔ 7 NHÀ MÙI TIỀN A.P.CA"",
+  ""TIMESTAMP"": ""12/08/2020 21:37:33"",
+  ""TOTAL_COST"": ""506.195 Đ""
+}",True,5.24,False,False,True,True
+mcocr_public_145014mikss.jpg,"{
+  ""SELLER"": ""MINIMART ANAN"",
+  ""ADDRESS"": ""Chợ Sùi Phú Thị Gia Lâm"",
+  ""TIMESTAMP"": ""16/08/2020-16:38"",
+  ""TOTAL_COST"": ""78,000""
+}",True,5.3,True,True,True,True
+mcocr_public_145014nrger.jpg,"{
+  ""SELLER"": ""MINIMART ANAN"",
+  ""ADDRESS"": ""Chợ Súi Phu Thị Gia Lâm"",
+  ""TIMESTAMP"": ""13/08/2020-10:41"",
+  ""TOTAL_COST"": ""208,000""
+}",True,5.37,True,True,True,True
+mcocr_public_145014wgjvg.jpg,"{
+  ""SELLER"": ""Co.op Food HN THE K-PARK"",
+  ""ADDRESS"": ""Tang 1,SH42 - Toa K3,Cong trinh chung cu ket hop dich vu tren o dat H-CT2 thuoc Du an Dau tu xay dung Khu nha o Hi Brand tai Khu do thi moi Van Phu, P. Phu La, Q. Ha Dong, Tp Ha Noi"",
+  ""TIMESTAMP"": ""23/09/2019 10:35:46"",
+  ""TOTAL_COST"": ""87,500.00""
+}",True,11.97,False,True,True,False
+mcocr_public_145014fvrpp.jpg,"{
+  ""SELLER"": ""Vitimex Quảng Ninh VinCom Cẩm Phả"",
+  ""ADDRESS"": ""Cẩm Phả - Quảng Ninh"",
+  ""TIMESTAMP"": ""09/08/2020"",
+  ""TOTAL_COST"": ""490,000""
+}",True,5.57,True,True,True,True
+mcocr_public_145014jfncf.jpg,"{
+  ""SELLER"": ""NHÀ SÁCH GD-TC CẨM PHẢ"",
+  ""ADDRESS"": ""ĐC: 212 Đường Trần Phú-Cẩm Phả"",
+  ""TIMESTAMP"": ""20:29:07 - 14/08/2020"",
+  ""TOTAL_COST"": ""60.000đ""
+}",True,5.87,True,True,True,True
+mcocr_public_145014ehtue.jpg,"{
+  ""SELLER"": ""VnCommerce"",
+  ""ADDRESS"": ""68-69 Đường Tôn Đức Thắng, P. Cẩm Thượng, Q.1, TP. Hồ Chí Minh"",
+  ""TIMESTAMP"": ""09/08/2020 18:07"",
+  ""TOTAL_COST"": ""42.600""
+}",True,5.82,False,False,False,True
+mcocr_public_145014wdhcw.jpg,"{
+  ""SELLER"": null,
+  ""ADDRESS"": null,
+  ""TIMESTAMP"": null,
+  ""TOTAL_COST"": ""84,000""
+}",True,3.26,True,True,True,True
+mcocr_public_145014nukhy.jpg,"{
+  ""SELLER"": ""CỬA HÀNG NÂM OÁNH"",
+  ""ADDRESS"": ""Thôn Phu Thuy, Xã Phù Thi, Huyện Gia Lam, TP Hà Nội"",
+  ""TIMESTAMP"": ""10-08-2020"",
+  ""TOTAL_COST"": ""70,000""
+}",True,6.07,True,False,True,True
+mcocr_public_145014ikozz.jpg,"{
+  ""SELLER"": ""NHÀ SÁCH GD-TC CẨM PHẢ"",
+  ""ADDRESS"": ""ĐC. 212 Đường Trần Phú-Cẩm Phả"",
+  ""TIMESTAMP"": ""09:55:24 - 15/08/2020"",
+  ""TOTAL_COST"": ""93.000đ""
+}",True,6.0,True,True,True,True
+mcocr_public_145014rvwat.jpg,"{
+  ""SELLER"": ""MINIMART ANAN"",
+  ""ADDRESS"": ""Chợ Súi Phủ Thị Gia Lám"",
+  ""TIMESTAMP"": ""11/08/2020-18:37"",
+  ""TOTAL_COST"": ""92,000""
+}",True,5.32,True,True,True,True
+mcocr_public_145014nqpwx.jpg,"{
+  ""SELLER"": ""VM+ QNH 112 Thanh Niên"",
+  ""ADDRESS"": ""Số 112 Thanh Niên, P. Cẩm Thành TP. Cẩm Pha, Quảng Ninh"",
+  ""TIMESTAMP"": ""10/08/2020 19:28"",
+  ""TOTAL_COST"": ""64.000""
+}",True,6.72,False,False,True,True
+mcocr_public_145014btidj.jpg,"{
+  ""SELLER"": ""TRUNG TÂM THƯƠNG MẠI AEON - HÀ ĐÔNG"",
+  ""ADDRESS"": ""024 2220 8788 - www.aeon.com.vn"",
+  ""TIMESTAMP"": ""18:33 12/08/2020"",
+  ""TOTAL_COST"": ""500.000""
+}",True,8.42,True,False,True,False
+mcocr_public_145014cbbmj.jpg,"{
+  ""SELLER"": ""MINIMART ANAN"",
+  ""ADDRESS"": ""Chợ Sùi Phu Thị Gia Lâm"",
+  ""TIMESTAMP"": ""Ngày: 12/08/2020-12:56"",
+  ""TOTAL_COST"": ""77,000""
+}",True,5.59,True,True,True,True
+mcocr_public_145014wxzpz.jpg,"{
+  ""SELLER"": ""MINIMART ANAN"",
+  ""ADDRESS"": ""Chợ Súi Phù Thị Gia Lâm"",
+  ""TIMESTAMP"": ""13/08/2020-10:51"",
+  ""TOTAL_COST"": ""376,000""
+}",True,5.36,True,True,True,True
+mcocr_public_145014yaivb.jpg,"{
+  ""SELLER"": ""Guitar Cafe"",
+  ""ADDRESS"": ""28 Phan Chu Trinh, Hiệp Phú, Quận 9, Hồ"",
+  ""TIMESTAMP"": ""05/10/2020"",
+  ""TOTAL_COST"": ""35,000""
+}",True,5.07,True,True,False,True
+mcocr_public_145014lbrqe.jpg,"{
+  ""SELLER"": ""MINIMART ANAN"",
+  ""ADDRESS"": ""Chợ Súi Phủ Thị Gia Lầm"",
+  ""TIMESTAMP"": ""12/08/2020-18:26"",
+  ""TOTAL_COST"": ""113,000""
+}",True,5.38,True,True,True,True
+mcocr_public_145014vtyrp.jpg,"{
+  ""SELLER"": ""HÒA ĐON BÁN HÀNG"",
+  ""ADDRESS"": ""Tp.Cẩm Phả - Quảng Ninh"",
+  ""TIMESTAMP"": ""11/08/2020"",
+  ""TOTAL_COST"": ""10.000""
+}",True,5.13,False,False,False,True
+mcocr_public_145014dhito.jpg,"{
+  ""SELLER"": ""MINIMART ANAN"",
+  ""ADDRESS"": ""Chợ Súi Phù Thị Gia Lăm"",
+  ""TIMESTAMP"": ""11/08/2020-07:19"",
+  ""TOTAL_COST"": ""387,000""
+}",True,5.47,True,True,True,True

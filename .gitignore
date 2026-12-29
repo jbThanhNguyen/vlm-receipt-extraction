@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+MC-OCR2021/
+kaggle_upload/
+_archive/
+models/
+
+# not part of this project
+VLM/
+results/*.pdf
+
+# large / secret files
+*.zip
+*.safetensors
+.env
