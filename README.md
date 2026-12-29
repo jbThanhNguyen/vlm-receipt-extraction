@@ -42,48 +42,30 @@ On val (used for analysis): zero-shot 64.2 / 63.0 / 86.1 / 80.9, all 4 = 45.7; L
 
 ### Quick start: extract one receipt
 
-Needs a CUDA GPU (≥ 12 GB) and `pip install torch transformers peft pillow`.
-`ADAPTER` is the folder from `notebooks/06_finetune_lora_kaggle.ipynb` (not in git, see *Reproduce*); omit the two adapter lines to run zero-shot.
+Needs a CUDA GPU (about 10 GB) and `pip install torch transformers peft pillow`.
+`models/lora_qwen3vl4b_receipts` is the adapter from notebook 06 (not in git, see *Reproduce*); call `load()` without it for zero-shot.
 
 ```python
-import json, re, torch
-from PIL import Image
-from transformers import Qwen3VLForConditionalGeneration, AutoProcessor
-from peft import PeftModel
+import sys; sys.path.insert(0, "src")
+from extract import load, extract
 
-BASE, ADAPTER = "Qwen/Qwen3-VL-4B-Instruct", "models/lora_qwen3vl4b_receipts"
-model = Qwen3VLForConditionalGeneration.from_pretrained(BASE, dtype=torch.float16, device_map="cuda:0")
-model = PeftModel.from_pretrained(model, ADAPTER).eval()
-processor = AutoProcessor.from_pretrained(BASE)
-
-PROMPT = """Đây là ảnh một hóa đơn bán hàng tiếng Việt.
-Hãy trích xuất 4 thông tin sau và CHỈ trả về đúng một object JSON, không giải thích gì thêm:
-{
-  "SELLER": "tên cửa hàng",
-  "ADDRESS": "địa chỉ cửa hàng",
-  "TIMESTAMP": "ngày giờ in trên hóa đơn",
-  "TOTAL_COST": "tổng tiền phải thanh toán"
-}
-Giữ nguyên chữ như trên hóa đơn. Thông tin nào không có thì để null."""
-
-
-def extract(image_path):
-    img = Image.open(image_path).convert("RGB")
-    img.thumbnail((1280, 1280))                      # same size as in training
-    img.save("tmp.jpg")
-    messages = [{"role": "user", "content": [{"type": "image", "image": "tmp.jpg"},
-                                             {"type": "text", "text": PROMPT}]}]
-    inputs = processor.apply_chat_template(messages, tokenize=True, add_generation_prompt=True,
-                                           return_dict=True, return_tensors="pt").to(model.device)
-    with torch.autocast("cuda", dtype=torch.float16):
-        out = model.generate(**inputs, max_new_tokens=256, do_sample=False)
-    text = processor.batch_decode(out[:, inputs["input_ids"].shape[1]:], skip_special_tokens=True)[0]
-    m = re.search(r"\{.*\}", text, re.DOTALL)
-    return json.loads(m.group(0)) if m else None
-
-
-print(extract("my_receipt.jpg"))
+model, processor = load("models/lora_qwen3vl4b_receipts")
+result = extract(model, processor, "my_receipt.jpg")      # use_lora=False -> same model, zero-shot
+print(result["fields"], result["seconds"], "s")
 ```
+
+`src/extract.py` uses the same prompt, image size and greedy decoding as the evaluation notebooks.
+
+### Demo app
+
+Gradio app: upload a photo and compare the LoRA and zero-shot answers side by side.
+
+```bash
+pip install gradio
+python app/app.py --adapter models/lora_qwen3vl4b_receipts --share
+```
+
+No local GPU? Run `notebooks/08_demo_kaggle.ipynb` on Kaggle (T4, interactive **Run All**) and open the printed `gradio.live` link.
 
 ### Reproduce the experiments
 
@@ -107,6 +89,7 @@ print(extract("my_receipt.jpg"))
 | `05_error_analysis.ipynb` | local | Re-score saved answers, sort errors into buckets |
 | `06_finetune_lora_kaggle.ipynb` | Kaggle T4 | LoRA training (~1.5 h) + val score; download the adapter |
 | `07_test_kaggle.ipynb` | Kaggle T4 | Upload the adapter as dataset `vlm-lora-adapter`; scores both settings on test, once (~50 min) |
+| `08_demo_kaggle.ipynb` | Kaggle T4 | Gradio demo with a public link |
 
 On Kaggle: GPU T4, Internet on, attach the datasets, **Run All**. Download `/kaggle/working` outputs into `results/` before the session stops.
 
@@ -157,8 +140,11 @@ On Kaggle: GPU T4, Internet on, attach the datasets, **Run All**. Download `/kag
 ```
 ├── src/
 │   ├── scoring.py            # ground truth + scoring (used locally and on Kaggle)
+│   ├── extract.py            # load the model (+ LoRA) and extract one receipt
 │   └── build_kaggle_zip.py   # builds the Kaggle dataset zip
-├── notebooks/                # 01–07, see the table above
+├── app/
+│   └── app.py                # Gradio demo
+├── notebooks/                # 01–08, see the table above
 ├── results/                  # saved model answers and training log
 ├── MC-OCR2021/               # data (not in git)
 ├── models/                   # LoRA adapter (not in git)
